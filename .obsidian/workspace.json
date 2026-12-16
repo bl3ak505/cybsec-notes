@@ -30,11 +30,7 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Books 📚/CEH-Guide/CEH_Study_Guide_-_Matt_Walker.pdf",
-                "page": 67,
-                "left": -6,
-                "top": 534,
-                "zoom": 2
+                "file": "Books 📚/CEH-Guide/CEH_Study_Guide_-_Matt_Walker.pdf"
               },
               "pinned": true,
               "icon": "lucide-file-text",
@@ -63,8 +59,8 @@
               "state": {
                 "file": "CEH/CEH--Quick 🦈/CEH_v13__Module_01_Introduction_to_Ethical_Hacking.pdf",
                 "page": 2,
-                "left": -92,
-                "top": 703,
+                "left": -56,
+                "top": 707,
                 "zoom": 1.6
               },
               "icon": "lucide-file-text",
@@ -78,15 +74,17 @@
               "type": "pdf",
               "state": {
                 "file": "CEH/CEH--official/CEHv13 - Module 01 - Introduction to Ethical Hacking.pdf",
-                "page": 1,
-                "zoom": 1
+                "page": 30,
+                "left": -14,
+                "top": 595,
+                "zoom": 1.1034923934989904
               },
               "icon": "lucide-file-text",
               "title": "CEHv13 - Module 01 - Introduction to Ethical Hacking"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -264,26 +262,32 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "4e9af872c16e873f",
+  "active": "85aaa07919e70d4f",
   "lastOpenFiles": [
-    "CEH/CEH--Quick 🦈/CEH_v13__Module_01_Introduction_to_Ethical_Hacking.pdf",
     "CEH/CEH--official/CEHv13 - Module 01 - Introduction to Ethical Hacking.pdf",
+    "Books 📚/CEH-Guide/CEH  Exam Guide, Fourth Edition by Matt Walker.pdf",
+    "Books 📚/CEH-Guide/CEH_Study_Guide_-_Matt_Walker.pdf",
+    "Books 📚/Linux-commands-cheat-sheet-2023-Red-Hat-Developer.pdf",
+    "CEH/CEH-V13-Free-Resources.md",
+    "Daily-ADCD/2026-03-23.md",
+    "Daily-ADCD/2026-03-24.md",
+    "Daily-ADCD/2026-03-31.md",
+    "Daily-ADCD/2026-04-01.md",
+    "Daily-ADCD/2026-03-09.md",
+    "Daily-ADCD/2026-05-13.md",
+    "CEH/CEH--Quick 🦈/CEH_v13__Module_01_Introduction_to_Ethical_Hacking.pdf",
     "CEH/CEH--official/CEHv13 - Module 20 - Cryptography.pdf",
     "CEH/CEH--official/CEHv13 - Module 19 - Cloud Computing.pdf",
     "CEH/CEH--official/CEHv13 - Module 18 - IoT and OT Hacking.pdf",
     "CEH/CEH--official/CEHv13 - Module 17 - Hacking Mobile Platforms.pdf",
     "CEH/CEH--official/CEHv13 - Module 16 - Hacking Wireless Networks.pdf",
     "CEH/CEH--official/CEHv13 - Module 15 - SQL Injection.pdf",
-    "CEH/CEH--official/CEHv13 - Module 14 - Hacking Web Applications.pdf",
-    "CEH/CEH--official/CEHv13 - Module 13 - Hacking Web Servers.pdf",
-    "CEH/CEH--official/CEHv13 - Module 12 - Evading IDS, Firewalls, and Honeypots.pdf",
     "Notes/OSI Model.md",
     "CEH/ceh-v13-notes/01 - Intro.md",
     "RedTeaming-Tactics-and-Techniques-master/SUMMARY.md",
     "CEH/CEH--Quick 🦈/CEH v13 — Module 17.md",
     "CEH/CEH--Deep/Module 02: Footprinting and Reconnaissance /README.md",
     "CEH/ceh-v13-notes/Modules.md",
-    "CEH/CEH-V13-Free-Resources.md",
     "CEH/CEHv13-notes-2/Information security and ethical hacking.md",
     "CEH/CEHv13-notes-2/README.md",
     "CEH/ceh-v13-notes/03 - Scanning networks.md",
@@ -296,12 +300,6 @@
     "CEH/ceh-v13-notes/20.3.md",
     "CEH/ceh-v13-notes/20.2.md",
     "CEH/ceh-v13-notes/20.1.md",
-    "CEH/ceh-v13-notes/19.4.md",
-    "CEH/ceh-v13-notes/19.3.md",
-    "CEH/ceh-v13-notes/19.2.md",
-    "CEH/ceh-v13-notes/19.1.md",
-    "CEH/ceh-v13-notes/18.5.md",
-    "CEH/ceh-v13-notes/18.4.md",
     "RedTeaming-Tactics-and-Techniques-master/lab/experiments/macros/Doc3/word/media/image1.png",
     "Files attached/Pasted image 20260319210053.png",
     "Files attached/Pasted image 20260424080121.jpg",
