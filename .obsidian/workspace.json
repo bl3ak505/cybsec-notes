@@ -79,10 +79,28 @@
               "state": {
                 "file": "CEH/CEH--official/CEHv13 - Module 01 - Introduction to Ethical Hacking.pdf",
                 "page": 1,
-                "zoom": 1
+                "left": -14,
+                "top": 1298,
+                "zoom": 1.1034923934989904
               },
               "icon": "lucide-file-text",
               "title": "CEHv13 - Module 01 - Introduction to Ethical Hacking"
+            }
+          },
+          {
+            "id": "ef51248343855ccd",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "CEH/ceh questions/CEHv13 Module 01 - Scenario-Based Questions & Exam Pattern Analysis.pdf",
+                "page": 3,
+                "left": -8,
+                "top": 207,
+                "zoom": 1.8555870549675308
+              },
+              "icon": "lucide-file-text",
+              "title": "CEHv13 Module 01 - Scenario-Based Questions & Exam Pattern Analysis"
             }
           }
         ],
@@ -266,8 +284,9 @@
   },
   "active": "4e9af872c16e873f",
   "lastOpenFiles": [
-    "CEH/CEH--Quick 🦈/CEH_v13__Module_01_Introduction_to_Ethical_Hacking.pdf",
+    "CEH/ceh questions/CEHv13 Module 01 - Scenario-Based Questions & Exam Pattern Analysis.pdf",
     "CEH/CEH--official/CEHv13 - Module 01 - Introduction to Ethical Hacking.pdf",
+    "CEH/CEH--Quick 🦈/CEH_v13__Module_01_Introduction_to_Ethical_Hacking.pdf",
     "Notes/OSI Model.md",
     "Books 📚/CEH-Guide/CEH_Study_Guide_-_Matt_Walker.pdf",
     "Books 📚/CEH-Guide/CEH  Exam Guide, Fourth Edition by Matt Walker.pdf",
