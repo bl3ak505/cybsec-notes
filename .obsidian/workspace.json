@@ -30,7 +30,9 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Books 📚/CEH-Guide/CEH_Study_Guide_-_Matt_Walker.pdf"
+                "file": "Books 📚/CEH-Guide/CEH_Study_Guide_-_Matt_Walker.pdf",
+                "page": 1,
+                "zoom": 1
               },
               "pinned": true,
               "icon": "lucide-file-text",
